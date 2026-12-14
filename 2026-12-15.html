@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>滤油机在线监测怎么搭？四个测点、三条报警线先定清楚</title>
+<meta name="keywords" content="滤油机在线监测,滤油机远程监控,滤油机压差报警,油液在线监测传感器,滤油机数据上云">
+<meta name="description" content="压差、油温、水分、真空四个测点装在哪，报警线怎么按旁通压力倒推，冷启动误报怎么挡。附最小可行配置表和阈值示例，照着搭。">
+<link rel="canonical" href="https://滤油机.中国/2026-12-15.html">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?b72b49dfd810d38b445d9b1ef63f81d4";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"Microsoft Yahei",system-ui,sans-serif;background:#f5f7f9;color:#333;line-height:1.8;font-size:17px;}
+.container{max-width:1100px;margin:0 auto;padding:0 15px;}
+header{background:#16325c;color:#fff;padding:16px 0;box-shadow:0 2px 6px rgba(0,0,0,0.08);}
+.header-box{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;}
+.logo{font-size:26px;font-weight:bold;}
+nav a{color:#fff;text-decoration:none;margin-left:26px;}
+nav a:first-child{margin-left:0;}
+nav a:hover{color:#ff7722;}
+article{background:#fff;padding:40px 35px;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,0.05);margin:45px auto;max-width:840px;}
+.back{color:#ff7722;text-decoration:none;margin-bottom:25px;display:inline-block;font-weight:500;}
+h1{font-size:28px;color:#16325c;margin-bottom:20px;line-height:1.4;}
+.art-info{font-size:14px;color:#888;margin-bottom:28px;padding-bottom:15px;border-bottom:1px solid #eee;}
+h2{font-size:22px;color:#16325c;margin:30px 0 15px;padding-bottom:8px;border-bottom:1px solid #f0f0f0;}
+h3{font-size:19px;color:#16325c;margin:22px 0 12px;}
+p{margin-bottom:20px;text-align:justify;}
+strong{color:#16325c;}
+ul,ol{margin:15px 0 22px 24px;}
+li{margin-bottom:10px;line-height:1.8;}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;}
+th{background:#16325c;color:#fff;padding:10px 8px;text-align:left;}
+td{padding:10px 8px;border-bottom:1px solid #eee;}
+tr:nth-child(even){background:#f9fafb;}
+.tips-block{background:#fff6ec;border-left:5px solid #ff7722;padding:20px;margin-top:30px;border-radius:0 8px 8px 0;}
+.safe-block{background:#f0f7ff;border-left:5px solid #4096ff;padding:20px;margin:20px 0;border-radius:0 8px 8px 0;}
+.warn-block{background:#fff2f0;border-left:5px solid #ff4d4f;padding:20px;margin:20px 0;border-radius:0 8px 8px 0;}
+a{color:#ff7722;text-decoration:none;}
+a:hover{text-decoration:underline;}
+footer{background:#222;color:#aaa;text-align:center;padding:35px 0;margin-top:20px;font-size:14px;}
+@media screen and (max-width: 640px){
+  article{padding:25px 18px;}
+  h1{font-size:22px;}
+  body{font-size:16px;}
+  table{font-size:13px;}
+  th,td{padding:8px 4px;}
+}
+</style>
+</head>
+<body>
+<header><div class="container header-box">
+<div class="logo">滤油机资讯网</div>
+<nav><a href="index.html">首页</a><a href="index.html#article">资讯科普</a><a href="vacuum-oil-filter.html">真空滤油机</a></nav>
+</div></header>
+<div class="container"><article>
+
+<a class="back" href="index.html">← 返回资讯首页</a>
+<h1>滤油机在线监测怎么搭？四个测点、三条报警线先定清楚</h1>
+<div class="art-info">发布时间：2026-12-15 | 栏目：技术发展 · 智能化运维</div>
+
+<p>滤油机在线监测不是装几只传感器往云上一传就完事。决定好不好用的，是测哪四个点、报警线卡在什么值、怎么把冷启动这类假信号挡在外面。</p>
+
+<h2>一、人工巡检漏在哪</h2>
+<p>班前看压差表、听声音、摸油温，做法没错，问题在间隔——三次巡检之间的事，表上不留痕迹。</p>
+<ul>
+<li><strong>窗口很短</strong>：从报警到旁通只剩滤芯寿命 5%-15% 的时间（HYDAC 估算），100 天寿命就是 5-15 天窗口。</li>
+<li><strong>趋势断点</strong>：含水量、颗粒度渐进变化，一周取一次样，曲线连不起来。</li>
+<li><strong>盲区时段</strong>：夜班、周末、外委值守，压差涨过线没人知道。</li>
+</ul>
+<p>巡检不必全废：班前那张点检表留着看外观、渗漏与异响，参数交给传感器。</p>
+
+<h2>二、四个测点，按优先级排</h2>
+<h3>1｜压差：唯一能算「还剩几天」的点</h3>
+<p>压差直接对应滤芯剩余容量。装法两种：进出口各一只压力传感器相减，或直接上压差变送器；前者省钱，但两只表要同量程、一起校零。慢涨与跳涨不同，判断见<a href="2026-11-16.html">压差变化怎么看</a>。</p>
+
+<h3>2｜油温与油压</h3>
+<p>油温决定粘度，也决定压差怎么解释：冬天油温低、粘度高，压差天然偏高。油压看泵与管路；加热型还要看前后温差，判断加热管衰减。</p>
+
+<h3>3｜水分与颗粒度</h3>
+<p>在线水分传感器以电容式为主，常见 0-100% 饱和度、±0.03；颗粒计数器按 ISO 4406 出等级，准确度约 ±1 级。两点最贵，一般只装关键油站。</p>
+
+<h3>4｜真空度与流量</h3>
+<p>真空净油机专用。真空度掉，含水量压不下来，排查见<a href="2026-11-19.html">真空度不足的原因</a>；流量掉先查吸油口与滤芯。</p>
+
+<h2>三、三条报警线怎么定</h2>
+<p>「压差到 0.5 bar 报警」这个数不能通用。整定只有一条硬逻辑：<strong>报警值低于旁通阀开启压力</strong>，中间留出换芯时间。</p>
+<ul>
+<li><strong>HYDAC</strong>：指示器整定在旁通开启压力以下 1 bar。压力过滤器旁通 6 bar 设 5 bar，回油旁通 3 bar 设 2 bar。出处见<a href="https://catalog.hydac.com/item/clogging-indicators-differential/vd--high-pressure-type-c--electrical-switch/306839" target="_blank" rel="nofollow">HYDAC 堵塞指示器样本</a>。</li>
+<li><strong>Atos 用比例</strong>：回油 CIA-E 出厂 2 bar，约合旁通压力的 70%；管路 CID-M 出厂 5 bar，约合 80%。</li>
+</ul>
+<p>三条线这么分：预警（整定值 75%）→ 报警（到整定值）→ 联锁（旁通压力或超温停机）。<a href="https://stauff.com/en/product-spotlight/hi-d-024" target="_blank" rel="nofollow">STAUFF HI-D-024</a> 即双级：设定 5 bar，75% 预警，100% 可联锁。</p>
+
+<h2>四、数据往上走：本地、边缘、云三层</h2>
+<p>断网也要能报警停机，所以本地层先做扎实。</p>
+<ul>
+<li><strong>本地</strong>：PLC 或采集盒，4-20 mA 与 Modbus RTU 进柜，管硬报警与联锁。</li>
+<li><strong>边缘</strong>：网关转 Modbus TCP / OPC UA / MQTT，本地至少存 30 天，别只信云。</li>
+<li><strong>云</strong>：趋势、报表、多站对比、短信推送。</li>
+</ul>
+<p>福建 500 千伏汀州变的智慧滤油系统就这么干：数据无线上云、气体超压直接停机，报道称效率提升约 40%。</p>
+<p>《电工技术》2026 年<a href="http://zazhi.chinaet.net/cn/article/pdf/preview/10.19768/j.cnki.dgjs.2026.02.039.pdf" target="_blank" rel="nofollow">那篇在线滤油装置论文</a>给出更细口径：进出油管各一只 ±0.1%FS 压力传感器，ΔP 误差 ≤±0.5 kPa，压力骤升超 30% 切泵，数据走 Modbus TCP。</p>
+
+<h2>五、两个最容易踩的坑</h2>
+<h3>冷启动误报</h3>
+<p>冬天粘度高，压差本就高，一开机就报警。被折腾几次往往把线抬到 1 bar 以上，等于拆保护。解法两种：温度门槛（油温低于 27℃ 抑制输出，iocto Deltronic 如此），或软件按温度-粘度曲线修正；<a href="https://www.buehler-technologies.com/en/fluidcontrol/filter-monitoring/" target="_blank" rel="nofollow">Bühler BCI</a> 也带冷启动抑制。</p>
+
+<h3>瞬时尖峰</h3>
+<p>阀切换、泵启停会有几百毫秒尖峰。STAUFF 要求持续超限 4 秒才切换；自采照办，取 3-5 秒滑动平均再比。</p>
+
+<h2>六、一套最小可行配置</h2>
+<table>
+<tr><th>测点</th><th>传感器</th><th>信号</th><th>阈值示例</th></tr>
+<tr><td>压差</td><td>压差变送器 0-5 bar</td><td>4-20 mA</td><td>预警 3.75 / 报警 5 bar</td></tr>
+<tr><td>油温</td><td>PT100 一体化变送器</td><td>4-20 mA</td><td>65℃ 报警、70℃ 停机</td></tr>
+<tr><td>油压</td><td>压力变送器 0-1.6 MPa</td><td>4-20 mA</td><td>低于额定出口压力 20%</td></tr>
+<tr><td>真空度</td><td>真空变送器</td><td>4-20 mA</td><td>按机型工作真空（A 系列 ≤133 Pa）</td></tr>
+<tr><td>水分（可选）</td><td>在线水分传感器</td><td>RS485</td><td>饱和度设高限</td></tr>
+<tr><td>颗粒度（可选）</td><td>在线颗粒计数器</td><td>RS485</td><td>超目标清洁度等级报警</td></tr>
+</table>
+<p>表内数值按旁通压力和额定参数倒推，仅作示例；验收核对见<a href="2026-12-14.html">滤油机验收的三张清单</a>。</p>
+
+<h2>七、小结</h2>
+<p>先把压差和油温做扎实，报警线从旁通压力倒推，冷启动加一道温度门槛，这套滤油机在线监测就能跑起来。别堆满传感器——数据上云没人看，等于没装。</p>
+<div class="tips-block">
+文中阈值与传感器参数取自公开样本和论文，实际整定以设备旁通压力、油品粘度和厂家说明书为准。更多在线监测与运维实务内容，欢迎访问<a href="https://滤油机.cn" target="_blank">滤油机.cn</a>查看。
+</div>
+
+</article></div>
+<footer><div class="container"><p>© 2026 滤油机资讯网 滤油机.中国 | 工业滤油设备科普、选型、保养知识分享</p></div></footer>
+</body>
+</html>
