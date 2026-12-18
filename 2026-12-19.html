@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>滤油机备件怎么备？一张易损件清单加安全库存算法</title>
+<meta name="keywords" content="滤油机备件,滤油机易损件,滤油机备件清单,备件安全库存,滤油机滤芯备件">
+<meta name="description" content="备滤油机备件别靠感觉：按耗材、易损件、长周期件分三级，用 Q=KMZ 算定额，再定补货点，附两年备件单与三个常见错法。">
+<link rel="canonical" href="https://滤油机.中国/2026-12-19.html">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?b72b49dfd810d38b445d9b1ef63f81d4";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"Microsoft Yahei",system-ui,sans-serif;background:#f5f7f9;color:#333;line-height:1.8;font-size:17px;}
+.container{max-width:1100px;margin:0 auto;padding:0 15px;}
+header{background:#16325c;color:#fff;padding:16px 0;box-shadow:0 2px 6px rgba(0,0,0,0.08);}
+.header-box{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;}
+.logo{font-size:26px;font-weight:bold;}
+nav a{color:#fff;text-decoration:none;margin-left:26px;}
+nav a:first-child{margin-left:0;}
+nav a:hover{color:#ff7722;}
+article{background:#fff;padding:40px 35px;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,0.05);margin:45px auto;max-width:840px;}
+.back{color:#ff7722;text-decoration:none;margin-bottom:25px;display:inline-block;font-weight:500;}
+h1{font-size:28px;color:#16325c;margin-bottom:20px;line-height:1.4;}
+.art-info{font-size:14px;color:#888;margin-bottom:28px;padding-bottom:15px;border-bottom:1px solid #eee;}
+h2{font-size:22px;color:#16325c;margin:30px 0 15px;padding-bottom:8px;border-bottom:1px solid #f0f0f0;}
+h3{font-size:19px;color:#16325c;margin:22px 0 12px;}
+p{margin-bottom:20px;text-align:justify;}
+strong{color:#16325c;}
+ul,ol{margin:15px 0 22px 24px;}
+li{margin-bottom:10px;line-height:1.8;}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;}
+th{background:#16325c;color:#fff;padding:10px 8px;text-align:left;}
+td{padding:10px 8px;border-bottom:1px solid #eee;}
+tr:nth-child(even){background:#f9fafb;}
+.tips-block{background:#fff6ec;border-left:5px solid #ff7722;padding:20px;margin-top:30px;border-radius:0 8px 8px 0;}
+.safe-block{background:#f0f7ff;border-left:5px solid #4096ff;padding:20px;margin:20px 0;border-radius:0 8px 8px 0;}
+.warn-block{background:#fff2f0;border-left:5px solid #ff4d4f;padding:20px;margin:20px 0;border-radius:0 8px 8px 0;}
+a{color:#ff7722;text-decoration:none;}
+a:hover{text-decoration:underline;}
+footer{background:#222;color:#aaa;text-align:center;padding:35px 0;margin-top:20px;font-size:14px;}
+@media screen and (max-width: 640px){
+  article{padding:25px 18px;}
+  h1{font-size:22px;}
+  body{font-size:16px;}
+  table{font-size:13px;}
+  th,td{padding:8px 4px;}
+}
+</style>
+</head>
+<body>
+<header><div class="container header-box">
+<div class="logo">滤油机资讯网</div>
+<nav><a href="index.html">首页</a><a href="index.html#article">资讯科普</a><a href="vacuum-oil-filter.html">真空滤油机</a></nav>
+</div></header>
+<div class="container"><article>
+
+<a class="back" href="index.html">← 返回资讯首页</a>
+<h1>滤油机备件怎么备？一张易损件清单加安全库存算法</h1>
+<div class="art-info">发布时间：2026-12-19 | 栏目：运维保养 · 备件管理</div>
+
+<p>滤油机备件最怕两件事：急着用时没有，囤了一堆又用不上。下面给一张按三级分类的易损件清单，再给一个能落地的安全库存算法，照着算完就能定下备几件、何时补货。</p>
+
+<h2>一、先分三级，别一锅端</h2>
+<p>滤油机备件按消耗速度与交期分三层。</p>
+<ul>
+<li><strong>耗材</strong>：粗滤芯、精滤芯、吸油滤芯、真空泵油、密封垫与 O 型圈。消耗快、单价低，必须常备。</li>
+<li><strong>易损机电件</strong>：压力表、压差开关、真空开关、油雾分离滤芯、聚结滤芯、相序继电器、指示灯。</li>
+<li><strong>长周期件</strong>：真空泵、电机、加热器、电磁阀、控制板。不常坏，一坏就停机等件。</li>
+</ul>
+<p>厂家口径也印证。ZJB 系列说明书建议滤芯每 1000 工作小时或 6 个月检查，真空泵油在 40℃ 以内每 500 工作小时更换、41–50℃ 缩到 300 小时（<a href="https://img2.goepe.com/docs/201312/1386297207_4967.pdf" target="_blank">ZJB-100 操控说明书</a>）。这类消耗可预期，按周期备即可。</p>
+<p>易损机电件不按时间坏、按拆装次数坏。Pall 把 HNP021 的压力表、真空开关、压差开关、油雾分离滤芯、聚结滤芯、相序继电器和一组 O 型圈打成一个「常用备件包」卖（<a href="https://www.pall.com/content/dam/pall/china/chinese-download-files/ftap/%E7%A3%B7%E9%85%B8%E9%85%AF%E6%8A%97%E7%87%83%E6%B2%B9%E5%87%80%E5%8C%96%E8%AE%BE%E5%A4%87.pdf" target="_blank">Pall 备件资料</a>），等于标出检修最常拆换的件，买整包比零配省事。</p>
+
+<h2>二、照着说明书抄一张两年备件单</h2>
+<p>ZJB 说明书末尾「使用二年推荐订货的备件」只列两项：过滤器密封垫 1 套、进出油管 1 套。厂家默认只做常规维护，实际按台数与工况扩一遍：滤芯按「台数×年更换次数」备一年量；密封件按接口与端盖各备 2–3 只；油管快接 1 套；压力表、压差开关各 1 只；泵与电机不必备整机，型号、厂家、系列号进台账。</p>
+<p>订货把三样说全可少来回两轮：设备型号与系列号、备件准确规格品名（有部件号附图）、泵与电机报制造厂和系列号，这是说明书写明的程序。</p>
+
+<h2>三、安全库存怎么算：Q=KMZ</h2>
+<p>外购备件定额常用公式是 <strong>Q = K × M × Z</strong>：M 为月平均消耗，Z 为供应周期（一年订一次取 12、半年取 6、一季度取 3、进口件取 24），K 按设备管理与供应条件在 1.1–1.4 间取（<a href="https://wiki.mbalib.com/wiki/Storage_quota_of_spare_parts" target="_blank">MBA智库·备件储备定额</a>）。套两个例子：</p>
+<ul>
+<li>100 型双级真空机精滤芯年换 4 支，M≈0.33 支/月；国产件一月到货 Z=1，K 取 1.2，Q≈0.4 支，实务取 <strong>1 支</strong>。</li>
+<li>密封垫年耗 6 套，M=0.5 套/月；季度订货 Z=3，K 取 1.2，Q=1.8，取 <strong>2 套</strong>。</li>
+</ul>
+<p>再定补货点：最低库存＝（年用量÷365）×交期，安全库存＝（最长交期−正常交期）×日消耗，两者相加即订货点（<a href="https://www.prometheusgroup.com/resources/posts/the-right-parts-at-the-right-time-how-to-manage-your-spare-parts-successfully" target="_blank">Prometheus Group 备件管理</a>）。进口件交期不稳，按最长交期算。</p>
+
+<h2>四、同型设备多，定额可以往下压</h2>
+<p>同种备件装得越多，同时坏的概率越小，定额不必等比放大。行业给的备件通用系数是：在装数×台数 1–5 取 1，6–10 取 0.9，11–20 取 0.8，21–30 取 0.7，31 以上取 0.6（<a href="https://supplier.alibaba.com/article/CTG077GCSY9.htm" target="_blank">备件储备定额的确定</a>）。十台同型机共用一种精滤芯，定额打八折合理；单台关键机的长周期件不能打折。手上没领用数据时，可先按「年消耗量的四分之一」起头，跑满一年再用真实数据替换。</p>
+
+<h2>五、仓库和台账的三件小事</h2>
+<ol>
+<li><strong>标签写全</strong>：适用机型、部件号、入库日期。滤芯有存放期，橡胶件会老化，先进先出。</li>
+<li><strong>领用即登记</strong>：每月汇总消耗量，这就是公式里的 M；没有 M，定额只能靠感觉。</li>
+<li><strong>按交期分批订</strong>：国产耗材一次订半年量省运费，进口件按 24 个月周期算定额。</li>
+</ol>
+<p>滤油机备件清单最好和点检绑在一起：见压差上升、真空度掉就知道该换哪件，可对照<a href="2026-12-10.html">滤油机点检表三张清单</a>；更换周期与压差判据见<a href="2026-11-03.html">滤芯更换时机</a>；质保期内备件谁承担，在<a href="2026-12-16.html">售后四项约定</a>里写清。</p>
+
+<h2>六、三种常见错法</h2>
+<ul>
+<li><strong>只备滤芯不备密封圈</strong>：拆一次漏一次，缺的往往是 O 型圈。</li>
+<li><strong>凭感觉加量</strong>：没有月均消耗，越备越多，两年后一半过期。</li>
+<li><strong>长周期件等坏了再买</strong>：泵和控制板交期常一两个月，停机损失远超备件占款。</li>
+</ul>
+<p>一句话：耗材按周期、易损件按频次、长周期件按交期，用 Q=KMZ 把数量算实。</p>
+
+<div class="tips-block">
+文中定额为示例，机型与交期差异大，请按台账替换 M、Z。需要按台数出一版备件清单与安全库存表，可到<a href="https://滤油机.cn" target="_blank">滤油机.cn</a>留机型与年运行小时数。
+</div>
+
+</article></div>
+<footer><div class="container"><p>© 2026 滤油机资讯网 滤油机.中国 | 工业滤油设备科普、选型、保养知识分享</p></div></footer>
+</body>
+</html>
