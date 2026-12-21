@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>滤油机真空泄漏怎么查？压升法算量，六个漏点定位</title>
+<meta name="keywords" content="滤油机真空泄漏,滤油机真空泄漏排查,真空滤油机漏点,滤油机真空泄漏量,滤油机真空泵密封件更换">
+<meta name="description" content="滤油机真空泄漏别急着换泵：按DL/T 521的压升法算出泄漏量，再按六个高发漏点定位，附密封件更换周期与复测方法。">
+<link rel="canonical" href="https://滤油机.中国/2026-12-22.html">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?b72b49dfd810d38b445d9b1ef63f81d4";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"Microsoft Yahei",system-ui,sans-serif;background:#f5f7f9;color:#333;line-height:1.8;font-size:17px;}
+.container{max-width:1100px;margin:0 auto;padding:0 15px;}
+header{background:#16325c;color:#fff;padding:16px 0;box-shadow:0 2px 6px rgba(0,0,0,0.08);}
+.header-box{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;}
+.logo{font-size:26px;font-weight:bold;}
+nav a{color:#fff;text-decoration:none;margin-left:26px;}
+nav a:first-child{margin-left:0;}
+nav a:hover{color:#ff7722;}
+article{background:#fff;padding:40px 35px;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,0.05);margin:45px auto;max-width:840px;}
+.back{color:#ff7722;text-decoration:none;margin-bottom:25px;display:inline-block;font-weight:500;}
+h1{font-size:28px;color:#16325c;margin-bottom:20px;line-height:1.4;}
+.art-info{font-size:14px;color:#888;margin-bottom:28px;padding-bottom:15px;border-bottom:1px solid #eee;}
+h2{font-size:22px;color:#16325c;margin:30px 0 15px;padding-bottom:8px;border-bottom:1px solid #f0f0f0;}
+h3{font-size:19px;color:#16325c;margin:22px 0 12px;}
+p{margin-bottom:20px;text-align:justify;}
+strong{color:#16325c;}
+ul,ol{margin:15px 0 22px 24px;}
+li{margin-bottom:10px;line-height:1.8;}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;}
+th{background:#16325c;color:#fff;padding:10px 8px;text-align:left;}
+td{padding:10px 8px;border-bottom:1px solid #eee;}
+tr:nth-child(even){background:#f9fafb;}
+.tips-block{background:#fff6ec;border-left:5px solid #ff7722;padding:20px;margin-top:30px;border-radius:0 8px 8px 0;}
+.safe-block{background:#f0f7ff;border-left:5px solid #4096ff;padding:20px;margin:20px 0;border-radius:0 8px 8px 0;}
+.warn-block{background:#fff2f0;border-left:5px solid #ff4d4f;padding:20px;margin:20px 0;border-radius:0 8px 8px 0;}
+a{color:#ff7722;text-decoration:none;}
+a:hover{text-decoration:underline;}
+footer{background:#222;color:#aaa;text-align:center;padding:35px 0;margin-top:20px;font-size:14px;}
+@media screen and (max-width: 640px){
+  article{padding:25px 18px;}
+  h1{font-size:22px;}
+  body{font-size:16px;}
+  table{font-size:13px;}
+  th,td{padding:8px 4px;}
+}
+</style>
+</head>
+<body>
+<header><div class="container header-box">
+<div class="logo">滤油机资讯网</div>
+<nav><a href="index.html">首页</a><a href="index.html#article">资讯科普</a><a href="vacuum-oil-filter.html">真空滤油机</a></nav>
+</div></header>
+<div class="container"><article>
+
+<a class="back" href="index.html">← 返回资讯首页</a>
+<h1>滤油机真空泄漏怎么查？压升法算量，六个漏点定位</h1>
+<div class="art-info">发布时间：2026-12-22 | 栏目：运维保养 · 故障排查</div>
+
+<p>滤油机真空泄漏是真空度上不去的头号原因，可多数现场第一反应是换真空泵，钱花了问题还在。其实停机一小时做一次压升测试，就能把"漏多少"算成数字，再按六个高发位置逐个定位。</p>
+
+<h2>一、先分清：是漏进的空气，还是抽不完的水汽</h2>
+<p>按说明书允许的条件，对比<strong>未进油抽空</strong>与<strong>正常进油</strong>两种状态的真空表读数。未进油时就建立不起规定真空，问题在密封、管路和真空泵；未进油正常、进油后明显变差，多与进油量超出处理能力、油中水分偏高有关。</p>
+<p>读数前先确认仪表是绝对压力还是相对真空度，误读会把好机器判成故障。真空泵油位偏低、油已浑浊，同样表现为真空上不去，先补水补油再谈检漏（见<a href="2026-11-23.html">真空泵油什么时候该换</a>）。</p>
+
+<h2>二、压升法：停机一小时，把泄漏变成数字</h2>
+<p>按 DL/T 521 附录 B 的做法：极限真空下关阀停泵，保持 1 小时后读表，按内腔容积代入公式。</p>
+<p>Q =（p₂ − p₁）× V / T，其中 p₁ 为极限真空度、p₂ 为保持 1 小时后的真空度（单位 Pa），V 为保持真空部分的内腔容积（单位 L），T 取 3600 s。滤油机真空泄漏量的限值，导则给的是二级机 ≤11 Pa·L/s、单级机 ≤150 Pa·L/s（<a href="https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F24A52BB19E05397BE0A0AB44A" target="_blank">DL/T 521-2018</a>）。</p>
+<p>举例：内腔 300 L 的机型，1 小时从 90 Pa 升到 900 Pa，Q = 810×300/3600 ≈ 67.5 Pa·L/s，低于单级机限值，说明本体密封尚可，重点转向泵与工艺负荷。</p>
+<p>压升里混着材料出气与残余水汽，不能全记成漏气；重复抽空后压升放慢，多半是水汽而非漏点。</p>
+
+<h2>三、六个高发漏点，按这个顺序查</h2>
+<ol>
+<li><strong>真空罐盖、视镜、法兰垫</strong>：拆装过的位置先查，垫圈压偏、粘油、硬化都会漏。</li>
+<li><strong>阀门阀杆密封与阀座</strong>：关阀不等于隔离，阀座内漏会让分段测试失真。</li>
+<li><strong>管路接头、软管、丝扣与仪表接口</strong>：负压下空气从缝隙被吸进来，外表看不出油迹。</li>
+<li><strong>真空泵轴封</strong>：油封失效常既漏气又渗油，泵体下方有油痕就该重点看。</li>
+<li><strong>排污阀、放油阀与冷凝器接口</strong>：最容易漏查，尤其带压差操作的机型。</li>
+<li><strong>进油管与吸油段</strong>：这段长期负压，漏气表现为进油不足、罐内起泡（见<a href="2026-12-02.html">吸油口漏气怎么判断</a>）。</li>
+</ol>
+
+<h2>四、定位手段：超声波先扫，氦检漏兜底</h2>
+<p>真空系统的漏是<strong>向内吸气</strong>，涂肥皂水不适用，液体可能被吸进油路；真空容器也不是压力容器，不能随意打压试漏。</p>
+<ul>
+<li><strong>超声波检漏</strong>：适合可触及的接头、阀杆、软管和罐体密封，运行中即可扫；背景噪声大或漏量极小时容易漏判。</li>
+<li><strong>氦检漏</strong>：压升法已确认有问题、超声波又找不到时用，长管路与大容积会延迟响应。</li>
+<li><strong>分段隔离</strong>：按罐体、冷凝器、泵组逐段做压升，把范围缩到一段再细查。</li>
+</ul>
+
+<h2>五、密封件多久换一次：按原厂分级，不按手感</h2>
+<p>DL/T 521 要求连续运行 150 h 以上时检查真空系统各部件（如油泵轴封）有无松动，三块表每年校验；换密封圈必须与油品相容，磷酸酯抗燃油要用氟橡胶，普通耐油橡胶会被溶胀。</p>
+<p>以旋片泵为例：一级维护每年一次，换工作液并做功能检查；二级维护约每 2 年，换径向轴密封圈与防护套筒；三级维护约每 4 年，整泵拆解、更换全部 O 形圈与密封件（<a href="https://www.pfeiffervacuum.cn/cn/zh/service/product-service/" target="_blank">真空泵维护分级</a>）。按每天 8 小时、每年 250 天算，两年约 4000 运行小时，与多数机型的实际换件节奏接近。</p>
+<p>硬规矩：<strong>拆开过的密封件一律换新</strong>。弹性体受热油浸后会变硬、压扁失弹，装回去看着严实，抽真空照样漏。</p>
+
+<h2>六、换完怎么验证，别只看表针</h2>
+<p>修完按修前同一条件复测：同一起始压力、同一保压时长、同一油温，对比前后压升值，回到限值以内再连跑 24 小时看真空是否稳定。</p>
+<p>记录四件事：漏点位置、更换件型号、压升结果、抽空时间。半年内重复同一漏点，多半是装配或选材问题。</p>
+
+<div class="tips-block">
+备好真空表、秒表、卷尺和内腔容积，一次停机即可完成。需要压升记录表，可到<a href="https://滤油机.cn" target="_blank">滤油机.cn</a>留言机型与真空等级。
+</div>
+
+</article></div>
+<footer><div class="container"><p>© 2026 滤油机资讯网 滤油机.中国 | 工业滤油设备科普、选型、保养知识分享</p></div></footer>
+</body>
+</html>
