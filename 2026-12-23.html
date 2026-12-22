@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>滤油机水汽负荷怎么降？抽速、冷凝、油温三笔账</title>
+<meta name="keywords" content="滤油机水汽负荷,滤油机水汽负荷怎么降,真空滤油机脱水慢,滤油机冷凝器不凝水,滤油机真空泵抽速">
+<meta name="description" content="滤油机水汽负荷降不下来，多半不是漏气：按处理量算出每小时抽水量，再核抽速、冷凝器和油温三笔账，附复测指标。">
+<link rel="canonical" href="https://滤油机.中国/2026-12-23.html">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?b72b49dfd810d38b445d9b1ef63f81d4";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"Microsoft Yahei",system-ui,sans-serif;background:#f5f7f9;color:#333;line-height:1.8;font-size:17px;}
+.container{max-width:1100px;margin:0 auto;padding:0 15px;}
+header{background:#16325c;color:#fff;padding:16px 0;box-shadow:0 2px 6px rgba(0,0,0,0.08);}
+.header-box{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;}
+.logo{font-size:26px;font-weight:bold;}
+nav a{color:#fff;text-decoration:none;margin-left:26px;}
+nav a:first-child{margin-left:0;}
+nav a:hover{color:#ff7722;}
+article{background:#fff;padding:40px 35px;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,0.05);margin:45px auto;max-width:840px;}
+.back{color:#ff7722;text-decoration:none;margin-bottom:25px;display:inline-block;font-weight:500;}
+h1{font-size:28px;color:#16325c;margin-bottom:20px;line-height:1.4;}
+.art-info{font-size:14px;color:#888;margin-bottom:28px;padding-bottom:15px;border-bottom:1px solid #eee;}
+h2{font-size:22px;color:#16325c;margin:30px 0 15px;padding-bottom:8px;border-bottom:1px solid #f0f0f0;}
+h3{font-size:19px;color:#16325c;margin:22px 0 12px;}
+p{margin-bottom:20px;text-align:justify;}
+strong{color:#16325c;}
+ul,ol{margin:15px 0 22px 24px;}
+li{margin-bottom:10px;line-height:1.8;}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;}
+th{background:#16325c;color:#fff;padding:10px 8px;text-align:left;}
+td{padding:10px 8px;border-bottom:1px solid #eee;}
+tr:nth-child(even){background:#f9fafb;}
+.tips-block{background:#fff6ec;border-left:5px solid #ff7722;padding:20px;margin-top:30px;border-radius:0 8px 8px 0;}
+.safe-block{background:#f0f7ff;border-left:5px solid #4096ff;padding:20px;margin:20px 0;border-radius:0 8px 8px 0;}
+.warn-block{background:#fff2f0;border-left:5px solid #ff4d4f;padding:20px;margin:20px 0;border-radius:0 8px 8px 0;}
+a{color:#ff7722;text-decoration:none;}
+a:hover{text-decoration:underline;}
+footer{background:#222;color:#aaa;text-align:center;padding:35px 0;margin-top:20px;font-size:14px;}
+@media screen and (max-width: 640px){
+  article{padding:25px 18px;}
+  h1{font-size:22px;}
+  body{font-size:16px;}
+  table{font-size:13px;}
+  th,td{padding:8px 4px;}
+}
+</style>
+</head>
+<body>
+<header><div class="container header-box">
+<div class="logo">滤油机资讯网</div>
+<nav><a href="index.html">首页</a><a href="index.html#article">资讯科普</a><a href="vacuum-oil-filter.html">真空滤油机</a></nav>
+</div></header>
+<div class="container"><article>
+
+<a class="back" href="index.html">← 返回资讯首页</a>
+<h1>滤油机水汽负荷怎么降？抽速、冷凝、油温三笔账</h1>
+<div class="art-info">发布时间：2026-12-23 | 栏目：运维保养 · 脱水工艺</div>
+
+<p>滤油机水汽负荷算不清，脱水就只能靠多循环、拼时长。它其实是三个数字的乘积：每小时要抽走多少水、真空泵折算下来能抽多少、冷凝器又能拦住多少。三笔账对上，脱水才快得起来。</p>
+
+<h2>一、先算负荷：每小时要抽走多少水</h2>
+<p>含水率按 mg/L 记，处理量按 L/h 记，两者相乘就是水的质量流量。一台 100 L/min 的机器，满负荷一小时过油 6000 L。来油含水 200 mg/L，一小时带进 1.2 kg 水；要出油 20 mg/L，只允许留 0.12 kg。差额 <strong>1.08 kg/h</strong>，都得在真空罐里汽化并被抽走。</p>
+<p>油里的水多是溶解态，不沉在罐底。靠升温煮沸行不通：矿物油超过 70℃ 氧化加快，漆膜油泥比水更难清。办法是降压——绝对压力降到 5～20 kPa，水的沸点落到 35～60℃，正落在油能长时间承受的温度带里（<a href="https://www.goldhomehipot.com/info/the-12-m-h-vacuum-oil-purifier-the-filter-is-103702906.html" target="_blank">真空下水的沸点与油温关系</a>）。</p>
+
+<h2>二、抽速账：泵口 30 L/s 不等于每小时抽 30 升水</h2>
+<p>把负荷换成抽速，才算清了滤油机水汽负荷的另一半。抽速标的是泵口容积流量，压力越低气体越稀，同样 30 L/s 装走的水汽少得多，折算只有一个式子：<strong>抽速 × 工作绝对压力 ÷ 常压</strong>。</p>
+<p>以工作真空 666 Pa、抽速 30 L/s 为例：666×30÷101325≈0.20 L/s，一小时约 710 L 标况气体。按水蒸气标况 22.4 L/mol 折算约 31 mol，折成水不到 <strong>0.6 kg/h</strong>。</p>
+<p>上一节的负荷 1.08 kg/h，泵的理论上限只有 0.57 kg/h 上下。单遍过油不可能把水降到位，只能循环多遍，或换抽速更大的机型。</p>
+<div class="safe-block">
+<p><strong>选型经验比例</strong>：真空泵抽速应大于蒸发水汽量与析出气体量之和的 2 倍，否则水汽一多，真空度立刻被顶住（见<a href="https://img2.goepe.com/docs/201312/1386297207_4967.pdf" target="_blank">ZJB 型真空滤油机说明书</a>的真空系统说明）。</p>
+</div>
+
+<h2>三、冷凝这一环：水汽没凝下来，泵等于空转</h2>
+<p>水汽先进冷凝器，再进冷却器，凝下的水落进储水器排掉，剩下的干气体才进真空泵。这一环把水汽体积压小，相当于放大泵的抽气能力。常见三个失误：</p>
+<ul>
+<li><strong>排水不及时</strong>：储水器满了没排，冷凝水积在冷却器里，抽气通道被水封住。</li>
+<li><strong>只靠风冷</strong>：夏季车间 35℃ 以上，风冷温差太小，水汽整股进泵。</li>
+<li><strong>冷却水断流</strong>：进水阀开度不足或结垢，出水温度偏高，同样凝不下来。</li>
+</ul>
+<p>巡检只看一个数：<strong>冷凝器出水温度</strong>。比进水高太多，说明冷凝负荷吃满，查水量、结垢和排水。</p>
+
+<h2>四、油温与成膜：温度不到位，负荷全压给泵</h2>
+<p>脱水靠表面积。油在真空罐里雾化成膜，接触面积放大数百倍，水才汽化得快；黏度一高，膜铺不开，蒸发面就塌了。</p>
+<p>所以冷油不能直接抽真空：先预热到 <strong>40℃ 以上</strong>再开泵，冬季尤其如此。工作带一般取 40～65℃，加热器表面温度压在 100℃ 以下，避免局部过热结焦。真空也不是越低越好，相对真空度超过 -0.095 MPa 后，轻组分被一起抽走，闪点跟着下降，会出现含水合格、闪点不合格的返工。</p>
+
+<h2>五、真空上不去，先分清漏气还是水汽</h2>
+<p>同样是真空度掉，原因不同：漏气是向内吸气，压升法一小时能算出来；水汽负荷是抽不完，表针晃但稳得住；不凝气是油里析出气体太多，泵排气口有持续气流。</p>
+<p>判断顺序：先做压升确认无漏（见<a href="2026-12-22.html">真空泄漏排查与六个漏点</a>），再看储水器出水速率与含水率是否匹配，最后核算抽速。跳过前两步直接换泵，多数是白花钱（基础判读见<a href="2026-11-19.html">真空度上不去怎么判断</a>）。</p>
+
+<h2>六、三条落地动作与复测</h2>
+<ol>
+<li><strong>先算负荷</strong>：处理量、进油含水、目标含水三个数填进去，得每小时抽水量，再跟泵 0.6 kg/h 的上限比，定循环遍数。</li>
+<li><strong>把冷凝器当设备管</strong>：每班看出水温度、每班排储水器，夏季风冷改水冷或加压缩机制冷。</li>
+<li><strong>温度写进规程</strong>：冷启动预热到 40℃、工作带 40～65℃、真空度不越过 -0.095 MPa。</li>
+</ol>
+<p>处理完复测两项硬指标：含水量 ≤3 mg/L、含气量 ≤0.1%（体积分数），这是 DL/T 521—2018 对双级真空净油机（A 系列）的验收值（<a href="https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F24A52BB19E05397BE0A0AB44A" target="_blank">标准详情页</a>）。</p>
+
+<div class="tips-block">
+三列就够用：处理量、进油含水、目标含水。改一个数，循环遍数够不够一眼能看出来。需要这张负荷核算表，可到<a href="https://滤油机.cn" target="_blank">滤油机.cn</a>留言机型与处理量。
+</div>
+
+</article></div>
+<footer><div class="container"><p>© 2026 滤油机资讯网 滤油机.中国 | 工业滤油设备科普、选型、保养知识分享</p></div></footer>
+</body>
+</html>
