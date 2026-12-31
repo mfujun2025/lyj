@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>滤油机β值怎么看？标称β200，现场为什么达不到</title>
+<meta name="keywords" content="滤油机β值,过滤比β值,滤芯β200什么意思,ISO 16889多次通过法,过滤效率与β值换算">
+<meta name="description" content="β值是上下游颗粒数之比，不是孔径。标称β200只在多遍台架上成立，讲清μm(c)、流量黏度、旁通压差与纳污量，附询价四要素与现场核对。">
+<link rel="canonical" href="https://滤油机.中国/2027-01-01.html">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?b72b49dfd810d38b445d9b1ef63f81d4";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"Microsoft Yahei",system-ui,sans-serif;background:#f5f7f9;color:#333;line-height:1.8;font-size:17px;}
+.container{max-width:1100px;margin:0 auto;padding:0 15px;}
+header{background:#16325c;color:#fff;padding:16px 0;box-shadow:0 2px 6px rgba(0,0,0,0.08);}
+.header-box{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;}
+.logo{font-size:26px;font-weight:bold;}
+nav a{color:#fff;text-decoration:none;margin-left:26px;}
+nav a:first-child{margin-left:0;}
+nav a:hover{color:#ff7722;}
+article{background:#fff;padding:40px 35px;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,0.05);margin:45px auto;max-width:840px;}
+.back{color:#ff7722;text-decoration:none;margin-bottom:25px;display:inline-block;font-weight:500;}
+h1{font-size:28px;color:#16325c;margin-bottom:20px;line-height:1.4;}
+.art-info{font-size:14px;color:#888;margin-bottom:28px;padding-bottom:15px;border-bottom:1px solid #eee;}
+h2{font-size:22px;color:#16325c;margin:30px 0 15px;padding-bottom:8px;border-bottom:1px solid #f0f0f0;}
+h3{font-size:19px;color:#16325c;margin:22px 0 12px;}
+p{margin-bottom:20px;text-align:justify;}
+strong{color:#16325c;}
+ul,ol{margin:15px 0 22px 24px;}
+li{margin-bottom:10px;line-height:1.8;}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;}
+th{background:#16325c;color:#fff;padding:10px 8px;text-align:left;}
+td{padding:10px 8px;border-bottom:1px solid #eee;}
+tr:nth-child(even){background:#f9fafb;}
+.tips-block{background:#fff6ec;border-left:5px solid #ff7722;padding:20px;margin-top:30px;border-radius:0 8px 8px 0;}
+.safe-block{background:#f0f7ff;border-left:5px solid #4096ff;padding:20px;margin:20px 0;border-radius:0 8px 8px 0;}
+.warn-block{background:#fff2f0;border-left:5px solid #ff4d4f;padding:20px;margin:20px 0;border-radius:0 8px 8px 0;}
+a{color:#ff7722;text-decoration:none;}
+a:hover{text-decoration:underline;}
+footer{background:#222;color:#aaa;text-align:center;padding:35px 0;margin-top:20px;font-size:14px;}
+@media screen and (max-width: 640px){
+  article{padding:25px 18px;}
+  h1{font-size:22px;}
+  body{font-size:16px;}
+  table{font-size:13px;}
+  th,td{padding:8px 4px;}
+}
+</style>
+</head>
+<body>
+<header><div class="container header-box">
+<div class="logo">滤油机资讯网</div>
+<nav><a href="index.html">首页</a><a href="index.html#article">资讯科普</a><a href="vacuum-oil-filter.html">真空滤油机</a></nav>
+</div></header>
+<div class="container"><article>
+
+<a class="back" href="index.html">← 返回资讯首页</a>
+<h1>滤油机β值怎么看？标称β200，现场为什么达不到</h1>
+<div class="art-info">发布时间：2027-01-01 | 栏目：技术 · 过滤精度与检测</div>
+
+<p>选型时问一句“过滤精度几微米”，基本拿不到有效信息。真正可比的是滤油机β值，也就是同一粒径下上游颗粒数与下游颗粒数之比。标称值按实验室台架给出，装到现场常差出一截——多半不是滤芯造假，而是试验条件和运行条件本来就不是一回事。</p>
+
+<h2>一、β值是比值，不是孔径</h2>
+<p>算法很简单：取大于等于某个粒径 x 的颗粒，上游数量除以下游数量，写作 βx(c)。换成过滤效率是 η=（1−1/β）×100%（<a href="https://www.donaldson.cn/zh/resources/technical-articles/understanding-beta-ratings/" target="_blank">唐纳森 β 值说明</a>）：</p>
+<ul>
+<li><strong>β2</strong>：效率 50%，两颗过一颗；</li>
+<li><strong>β10 / β75</strong>：90% 与 98.67%；</li>
+<li><strong>β200</strong>：99.5%，200 颗漏 1 颗；β1000 是 99.9%。</li>
+</ul>
+<p>所以微米数单独看没意义。<strong>两支都印着“10 微米”的滤芯，一支 β10=10、一支 β10=1000，透过的颗粒数差 100 倍</strong>（<a href="https://m.sohu.com/a/1121365572_121609040/" target="_blank">滤芯精度科普</a>）。名义精度、绝对精度至今没有统一口径，“1 微米”这四个字的实际效率可以相差很远。</p>
+
+<h2>二、标称值是在什么台架上测的</h2>
+<p>现行方法是 ISO 16889 多次通过法，版本为 ISO 16889:2022（第三版，2022 年 1 月出版，取代 2008 版）。它连续往油里加 ISO 中等试验粉尘，用按 ISO 11171 校准的颗粒计数器数上下游颗粒，结果标 μm(c)（<a href="https://cdn.standards.iteh.ai/samples/77245/cf5852383c38454db564a44d9940c6b0/ISO-16889-2022.pdf" target="_blank">标准预览</a>）。三个前提常被忽略：</p>
+<ul>
+<li>标准自身有适用范围——不小于 25 μm(c) 的平均过滤比达到 75 以上、末端油池重量法浓度低于 200 mg/L 的滤芯；</li>
+<li>分 3、10、15 mg/L 三档加尘浓度，不同档的结果不能横着比；</li>
+<li>标准原文写明，该试验用于区分滤芯间的性能差异，<strong>并不代表实际现场工况下的表现</strong>。</li>
+</ul>
+<p>还有一层换算陷阱：旧 ISO 4572 习惯用 β200 当“绝对”，ISO 16889 习惯写 β1000，前者标 μm、后者标 μm(c)，字面接近却不能直接对号。</p>
+
+<h2>三、现场差一截的四个折损点</h2>
+<ol>
+<li><strong>流量超了</strong>：β 值在规定流量下测出，实际流量更大，滤材面速上升，穿透率跟着上升。</li>
+<li><strong>黏度与温度变了</strong>：油温低、黏度高，颗粒跟随性改变，同一支滤芯效率会漂；冷油启动的第一遍，多数只是“过油”。</li>
+<li><strong>压差顶到旁通</strong>：滤芯堵塞后旁通开启，油绕过滤材，压差表还在正常区间。发讯压差必须设得低于旁通开启压力，否则报警形同失效（<a href="https://www.atos.com.cn/bookpic/LF020.pdf" target="_blank">过滤指南</a>）。</li>
+<li><strong>装不到位</strong>：滤芯没压紧、O 圈翻边、滤芯座密封面有划伤，都会形成短路通道。这类损失与 β 值无关，却最常被算到滤芯头上。</li>
+</ol>
+<p>还要分清两件事：β 值只说明“拦得住多少”，<strong>不说明能拦多久</strong>。纳污量小的滤芯在高污染油里很快堵死，平均效率反而更低。</p>
+
+<h2>四、询价时这样问，才拿得到真数据</h2>
+<p>报滤油机β值和问滤芯时，把“要几微米”换成四个要素，供需双方才能对上同一件事：</p>
+<ul>
+<li><strong>粒径与标法</strong>：写清 x μm(c) 与 βx，注明依据 ISO 16889:2022，并索取测试报告；</li>
+<li><strong>工况三件套</strong>：实际流量、油品黏度、工作温度，缺一项效率就没法核；</li>
+<li><strong>终点压差与纳污量</strong>：决定更换频率，是长期成本的主变量；</li>
+<li><strong>化学兼容</strong>：端盖、O 圈、胶黏剂一起核对，不只问滤材。</li>
+</ul>
+
+<h2>五、三条现场核对</h2>
+<ul>
+<li>用目标清洁度倒推精度：要 -/17/14，10 微米级走多遍即可，做法见<a href="2026-12-31.html">风电场滤油的一机一档</a>；</li>
+<li>每轮过滤后取样，看清洁度等级是否真的变（<a href="2026-11-17.html">清洁度等级怎么读</a>）；</li>
+<li>压差、流量、油温三个读数一起记，缺一个就判断不出“没效果”卡在哪一步。</li>
+</ul>
+
+<div class="tips-block">
+滤油机β值的正确问法是三样一起给：粒径 μm(c)、βx 数值、依据的标准版本。现场比标称差一截，多半出在流量、黏度、旁通和装配四处；纳污量与终点压差才是成本主变量。需要按自家油品与流量核算滤芯配置，可到<a href="https://滤油机.cn" target="_blank">滤油机.cn</a>留言说明油品、流量和目标清洁度，过滤精度与清洁度等级的换算表见<a href="2026-11-01.html">过滤精度怎么选</a>。
+</div>
+
+</article></div>
+<footer><div class="container"><p>© 2026 滤油机资讯网 滤油机.中国 | 工业滤油设备科普、选型、保养知识分享</p></div></footer>
+</body>
+</html>
